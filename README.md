@@ -37,3 +37,4 @@ Run `python -m http.server` in this folder, then open http://localhost:8000.
 - PM10 is closely related to PM2.5 and likely explains much of the accuracy.
 - AQI limits follow the dataset (pre-2024 US EPA) and are applied to hourly readings.
 - It classifies the current hour and does not forecast future air quality.
+- 
