@@ -2,7 +2,7 @@
 
 Predicts the AQI category for 10 Pakistani cities from pollutant, weather and time data, without using PM2.5.
 
-**Live demo:** https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/
+**Live demo:** [https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/](https://samme-creator.github.io/AIR_PREDICTION_MODEL/)
 
 ## Data
 21,840 hourly records starting 6 November 2025, from the Hugging Face dataset
